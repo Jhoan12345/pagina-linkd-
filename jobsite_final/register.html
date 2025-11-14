@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WorkLink — Registro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-white">
+  <header class="topbar">
+    <div class="brand"><a href="index.html">WorkLink</a></div>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="jobs.html">Empleos</a>
+      <a href="register.html" class="active">Registro</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>Registro de candidato</h1>
+    <p class="lead">Crea tu perfil para que la asesoría IA use tus habilidades como referencia.</p>
+    <form id="registerForm" class="card-forms">
+      <div class="form-row"><label>Nombre completo<input type="text" name="name" required></label></div>
+      <div class="form-row"><label>Email<input type="email" name="email" required></label></div>
+      <div class="form-row"><label>Teléfono<input type="text" name="phone"></label></div>
+      <div class="form-row"><label>Ciudad<input type="text" name="city"></label></div>
+      <div class="form-row"><label>Habilidades (separadas por coma)<input type="text" name="skills" placeholder="ej: React, SQL, Diseño UX"></label></div>
+      <div class="form-row"><label>Hoja de vida (PDF)<input type="file" name="cv" accept=".pdf,.doc,.docx"></label></div>
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="submit">Guardar perfil</button>
+      </div>
+    </form>
+
+    <section id="profilePreview" class="profile-preview" aria-hidden="true">
+      <h2>Perfil guardado</h2>
+      <div id="profileContent"></div>
+      <button class="btn" id="editProfile">Editar</button>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <p>WorkLink · La mejor pagina de empleo en el mundo...</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

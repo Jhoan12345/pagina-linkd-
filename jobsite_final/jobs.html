@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WorkLink — Ofertas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-white">
+  <header class="topbar">
+    <div class="brand"><a href="index.html">WorkLink</a></div>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="jobs.html" class="active">Empleos</a>
+      <a href="register.html">Registro</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <div class="list-header">
+      <div>
+        <h1>Ofertas de empleo (ejemplo)</h1>
+        <p class="lead">20 ofertas de ejemplo con descripciones reales y asesoría IA. Activa "Asesoría IA" para obtener sugerencias relacionadas a la oferta seleccionada.</p>
+      </div>
+      <div class="controls">
+        <label class="ia-switch"><input id="iaToggle" type="checkbox"> Asesoría IA</label>
+        <input id="searchBox" placeholder="Buscar por título, empresa o ubicación" />
+      </div>
+    </div>
+
+    <div class="content-columns">
+      <div id="jobsList" class="jobs-list" aria-live="polite">
+        <!-- Jobs injected by JS -->
+      </div>
+
+      <aside class="detail-pane" id="detailPane" aria-hidden="true">
+        <button class="close" id="closeDetail">&times;</button>
+        <div id="detailContent"></div>
+      </aside>
+    </div>
+
+    <nav class="pagination" aria-label="Paginación">
+      <button class="page-btn" id="prevPage">&larr; Prev</button>
+      <span id="pageInfo">Página 1</span>
+      <button class="page-btn" id="nextPage">Next &rarr;</button>
+    </nav>
+  </main>
+
+  <!-- Apply modal -->
+  <div id="applyModal" class="modal" aria-hidden="true">
+    <div class="modal-panel">
+      <button class="close" id="closeApply">&times;</button>
+      <h2>Postular a oferta</h2>
+      <form id="applyForm">
+        <div class="form-row"><label>Nombre completo<input type="text" name="name" required></label></div>
+        <div class="form-row"><label>Email<input type="email" name="email" required></label></div>
+        <div class="form-row"><label>Teléfono<input type="text" name="phone"></label></div>
+        <div class="form-row"><label>Hoja de vida (PDF)<input type="file" name="cv" accept=".pdf,.doc,.docx" required></label></div>
+        <div class="form-row"><label>Mensaje (opcional)<textarea name="message"></textarea></label></div>
+        <div class="modal-actions">
+          <button class="btn btn-primary" type="submit">Enviar</button>
+          <button class="btn btn-ghost" type="button" id="cancelApply">Cancelar</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <footer class="footer container">
+    <p>WorkLink · La mejor pagina de empleo en el mundo...</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

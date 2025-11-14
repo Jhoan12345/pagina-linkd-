@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WorkLink — Detalle de oferta</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="theme-white">
+  <header class="topbar">
+    <div class="brand"><a href="index.html">WorkLink</a></div>
+    <nav class="nav">
+      <a href="index.html">Inicio</a>
+      <a href="jobs.html">Empleos</a>
+      <a href="register.html">Registro</a>
+    </nav>
+  </header>
+
+  <main class="container detail">
+    <a class="back" href="jobs.html">&larr; Volver a ofertas</a>
+    <article class="job-card big-card" id="detailCard">
+      <header>
+        <h1 id="jobTitle">Título</h1>
+        <div class="meta"><span id="company">Empresa</span> · <span id="location">Ubicación</span></div>
+      </header>
+
+      <section>
+        <h3>Descripción</h3>
+        <p id="jobDesc"></p>
+      </section>
+
+      <section class="apply">
+        <div class="ia-card" id="iaCard">
+          <strong>Asesoría IA (visual)</strong>
+          <p id="iaText">Activa la casilla en la página de empleos para ver recomendaciones.</p>
+        </div>
+        <div class="actions">
+          <button class="btn btn-primary" id="applyBtn">Postularme</button>
+          <button class="btn btn-ghost" id="saveBtn">Guardar</button>
+        </div>
+      </section>
+    </article>
+  </main>
+
+  <footer class="footer container">
+    <p>WorkLink · La mejor pagina de empleo en el mundo...</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
